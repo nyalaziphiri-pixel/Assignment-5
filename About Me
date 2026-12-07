@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eunice Phiri | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Eunice Phiri</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Professional Portfolio</h2>
+    <p>
+      Teaching Assistant | Student | Emerging Professional
+    </p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Welcome to my professional portfolio. This website showcases my coursework,
+    projects, technical skills, and professional development throughout this course.
+    My goal is to demonstrate both the knowledge I have gained and my ability to
+    apply those skills to real-world challenges.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card">Microsoft Excel</div>
+    <div class="skill-card">PowerPoint</div>
+    <div class="skill-card">Data Analysis</div>
+    <div class="skill-card">Research</div>
+    <div class="skill-card">Communication</div>
+    <div class="skill-card">Project Management</div>
+    <div class="skill-card">Data Visualization</div>
+    <div class="skill-card">Critical Thinking</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>Assignment 1</h3>
+    <p><strong>Objective:</strong> Describe the project goal.</p>
+    <p><strong>Tools:</strong> Add software used.</p>
+    <p><strong>Reflection:</strong> Summarize what you learned.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Assignment 2</h3>
+    <p><strong>Objective:</strong> Describe the project goal.</p>
+    <p><strong>Tools:</strong> Add software used.</p>
+    <p><strong>Reflection:</strong> Summarize what you learned.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Assignment 3</h3>
+    <p><strong>Objective:</strong> Describe the project goal.</p>
+    <p><strong>Tools:</strong> Add software used.</p>
+    <p><strong>Reflection:</strong> Summarize what you learned.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Assignment 4</h3>
+    <p><strong>Objective:</strong> Describe the project goal.</p>
+    <p><strong>Tools:</strong> Add software used.</p>
+    <p><strong>Reflection:</strong> Summarize what you learned.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Tutorial / Project 5</h3>
+    <p><strong>Objective:</strong> Describe the project.</p>
+    <p><strong>Tools:</strong> Add software used.</p>
+    <p><strong>Reflection:</strong> Summarize what you learned.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Tutorial / Project 6</h3>
+    <p><strong>Objective:</strong> Describe the project.</p>
+    <p><strong>Tools:</strong> Add software used.</p>
+    <p><strong>Reflection:</strong> Summarize what you learned.</p>
+  </div>
+
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <p>
+    Upload your resume as "resume.pdf" to the repository.
+  </p>
+
+  <a class="btn" href="resume.pdf" target="_blank">
+    Download Resume
+  </a>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <p>Email: your.email@example.com</p>
+  <p>LinkedIn: linkedin.com/in/yourprofile</p>
+  <p>GitHub: github.com/yourusername</p>
+</section>
+
+<footer>
+  <p>© 2026 Eunice Phiri | Portfolio</p>
+</footer>
+
+</body>
+</html>
